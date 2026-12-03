@@ -1,0 +1,195 @@
+.emp-alert-header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+
+  padding:30px;
+
+  background:white;
+
+  border-radius:20px;
+
+  margin-bottom:25px;
+
+  box-shadow:0 6px 18px rgba(0,0,0,.08);
+}
+
+.emp-alert-icon{
+  width:90px;
+  height:90px;
+
+  background:#0d47a1;
+  color:white;
+
+  border-radius:50%;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  font-size:40px;
+}
+
+.emp-alert-title{
+  margin:0;
+
+  color:#0d47a1;
+
+  font-size:3rem;
+  font-weight:700;
+}
+
+.emp-alert-subtitle{
+  color:#5f6b7a;
+}
+
+/* KPI */
+
+.emp-alert-stats{
+  display:grid;
+
+  grid-template-columns:repeat(3,1fr);
+
+  gap:20px;
+
+  margin-bottom:25px;
+}
+
+.emp-alert-kpi{
+  display:flex;
+
+  align-items:center;
+
+  gap:20px;
+
+  padding:25px;
+
+  border-radius:18px;
+
+  box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+.emp-alert-kpi svg{
+  font-size:48px;
+}
+
+.stock{
+  background:#e8f3ff;
+}
+
+.caducidad{
+  background:#ffe9ef;
+}
+
+.general{
+  background:#e4f9ff;
+}
+
+/* pestañas */
+
+.alert-tabs{
+  display:flex;
+
+  gap:10px;
+
+  margin-bottom:20px;
+
+  flex-wrap:wrap;
+}
+
+.alert-tab{
+  padding:12px 25px;
+
+  border:none;
+
+  border-radius:14px;
+
+  background:white;
+
+  font-weight:600;
+}
+
+.alert-tab.active{
+  background:#0d47a1;
+  color:white;
+}
+
+/* tabla */
+
+.table thead th{
+  background:#002c75;
+
+  color:white;
+
+  text-align:center;
+}
+
+.table td{
+  text-align:center;
+  vertical-align:middle;
+}
+
+.danger-icon{
+  color:#dc3545;
+  font-size:22px;
+}
+
+.info-icon{
+  color:#1565c0;
+  font-size:22px;
+}
+
+/* estados */
+
+.status{
+  padding:8px 14px;
+
+  border-radius:20px;
+
+  font-weight:600;
+}
+
+.pending{
+  background:#fff2d8;
+  color:#ff8c00;
+}
+
+.revision{
+  background:#ffe0ea;
+  color:#d63384;
+}
+
+.info{
+  background:#dff1ff;
+  color:#0d6efd;
+}
+
+/* boton */
+
+.refresh-btn{
+  min-width:160px;
+}
+
+/* responsive */
+
+@media(max-width:992px){
+
+  .emp-alert-header{
+    flex-direction:column;
+    text-align:center;
+  }
+
+  .emp-alert-stats{
+    grid-template-columns:1fr;
+  }
+
+}
+
+@media(max-width:768px){
+
+  .emp-alert-title{
+    font-size:2rem;
+  }
+
+}

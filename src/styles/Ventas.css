@@ -1,0 +1,262 @@
+/* =========================
+   ENCABEZADO
+========================= */
+
+.ventas-header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+
+  background: white;
+  padding: 25px;
+
+  border-radius: 20px;
+
+  margin-bottom: 25px;
+
+  box-shadow: 0 4px 12px rgba(0,0,0,.08);
+}
+
+.ventas-icon {
+  width: 80px;
+  height: 80px;
+
+  background: #0d47a1;
+  color: white;
+
+  border-radius: 50%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-size: 35px;
+}
+
+.ventas-title {
+  margin: 0;
+  color: #0d47a1;
+  font-weight: 700;
+}
+
+.ventas-subtitle {
+  margin: 0;
+  color: #6c757d;
+}
+
+/* =========================
+   TARJETAS SUPERIORES
+========================= */
+
+.ventas-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+
+  margin-bottom: 25px;
+}
+
+.venta-card {
+  background: #ffffff;
+
+  border-radius: 20px;
+
+  padding: 25px 20px;
+
+  text-align: center;
+
+  box-shadow:
+    0 8px 25px rgba(13, 71, 161, 0.08),
+    0 2px 8px rgba(0, 0, 0, 0.05);
+
+  transition: all .3s ease;
+
+  border: 1px solid rgba(13, 71, 161, 0.08);
+}
+
+.venta-card:hover {
+  transform: translateY(-5px);
+
+  box-shadow:
+    0 12px 30px rgba(13, 71, 161, 0.12),
+    0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+
+.venta-stat-icon {
+  font-size: 26px;
+  color: #1565c0;
+
+  margin-bottom: 12px;
+}
+
+.venta-card h2 {
+  color: #0d47a1;
+
+  font-size: 2rem;
+  font-weight: 700;
+
+  margin-bottom: 5px;
+}
+
+.venta-card p {
+  color: #6c757d;
+  font-size: 1rem;
+  margin: 0;
+}
+
+/* =========================
+   PANEL DERECHO
+========================= */
+
+.venta-card-right {
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.venta-card-right .card-header {
+  font-size: 22px;
+  font-weight: 600;
+}
+
+/* =========================
+   PRODUCTOS VENTA ACTUAL
+========================= */
+
+.venta-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 10px;
+
+  margin-bottom: 18px;
+}
+
+.cantidad-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.cantidad-box button {
+  width: 35px;
+  height: 35px;
+
+  border-radius: 50%;
+  border: none;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* =========================
+   TABLA
+========================= */
+
+.table th {
+  text-align: center;
+  vertical-align: middle;
+}
+
+.table td {
+  text-align: center;
+  vertical-align: middle;
+}
+
+.table tbody tr:hover {
+  background: #f8fbff;
+}
+
+/* =========================
+   BOTONES +
+========================= */
+
+.btn.rounded-circle {
+  width: 42px;
+  height: 42px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0;
+}
+
+/* =========================
+   SELECT CATEGORIAS
+========================= */
+
+.categoria-select {
+  max-width: 250px;
+}
+
+/* =========================
+   TOTAL
+========================= */
+
+.text-primary.fw-bold {
+  font-size: 56px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:992px){
+
+  .ventas-stats{
+    grid-template-columns: repeat(2,1fr);
+  }
+
+}
+
+@media(max-width:768px){
+
+  .ventas-stats{
+    grid-template-columns: 1fr;
+  }
+
+  .ventas-header{
+    flex-direction: column;
+    text-align: center;
+  }
+
+}
+
+.text-primary.fw-bold{
+    white-space: nowrap;
+    font-size: 3.5rem;
+}
+
+.venta-item span:first-child{
+    flex: 1;
+    margin-right: 10px;
+}
+
+.ventas-header,
+.venta-card,
+.card {
+    width: 100%;
+}
+
+.venta-card:nth-child(1) .venta-stat-icon,
+.venta-card:nth-child(1) h2 {
+  color: #2e7d32;
+}
+
+.venta-card:nth-child(2) .venta-stat-icon,
+.venta-card:nth-child(2) h2 {
+  color: #1565c0;
+}
+
+.venta-card:nth-child(3) .venta-stat-icon,
+.venta-card:nth-child(3) h2 {
+  color: #7b1fa2;
+}
+
+.venta-card:nth-child(4) .venta-stat-icon,
+.venta-card:nth-child(4) h2 {
+  color: #ef6c00;
+}

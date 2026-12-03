@@ -1,0 +1,365 @@
+/* =========================
+   ENCABEZADO
+========================= */
+
+.inventory-manager-header {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+
+  background: rgba(255,255,255,.97);
+
+  padding: 30px;
+
+  border-radius: 22px;
+
+  margin-bottom: 25px;
+
+  box-shadow: 0 6px 18px rgba(0,0,0,.08);
+}
+
+.inventory-manager-icon {
+  width: 100px;
+  height: 100px;
+
+  background: #0d47a1;
+  color: white;
+
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 45px;
+}
+
+.inventory-manager-title {
+  margin: 0;
+
+  color: #0d47a1;
+
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.inventory-manager-subtitle {
+  margin-top: 6px;
+
+  color: #54657a;
+
+  font-size: 1.15rem;
+}
+
+/* =========================
+   TARJETAS KPI
+========================= */
+
+.inventory-manager-stats {
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 20px;
+
+  margin-bottom: 25px;
+}
+
+.inventory-stat {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+
+  padding: 25px;
+
+  border-radius: 18px;
+
+  transition: .3s;
+
+  box-shadow: 0 6px 15px rgba(0,0,0,.08);
+}
+
+.inventory-stat:hover {
+  transform: translateY(-4px);
+}
+
+.inventory-stat svg {
+  font-size: 48px;
+}
+
+.inventory-stat h2 {
+  margin: 0;
+
+  font-size: 2rem;
+
+  font-weight: 700;
+}
+
+.inventory-stat p {
+  margin: 0;
+  font-weight: 600;
+}
+
+/* colores */
+
+.total {
+  background: #eaf3ff;
+}
+
+.total svg,
+.total h2 {
+  color: #0d47a1;
+}
+
+.stock {
+  background: #dff7f1;
+}
+
+.stock svg,
+.stock h2 {
+  color: #009688;
+}
+
+.warning {
+  background: #fff4e5;
+}
+
+.warning svg,
+.warning h2 {
+  color: #ff9800;
+}
+
+.danger {
+  background: #ffe8ec;
+}
+
+.danger svg,
+.danger h2 {
+  color: #f44336;
+}
+
+/* =========================
+   TARJETAS GENERALES
+========================= */
+
+.card {
+  border: none !important;
+
+  border-radius: 18px !important;
+
+  overflow: hidden;
+
+  box-shadow: 0 8px 20px rgba(0,0,0,.08);
+}
+
+.card-header {
+  background: linear-gradient(
+    90deg,
+    #002c75,
+    #0d47a1
+  ) !important;
+
+  color: white !important;
+
+  border: none !important;
+
+  font-size: 1.15rem;
+  font-weight: 600;
+
+  padding: 15px 20px;
+}
+
+/* =========================
+   FILTROS
+========================= */
+
+.form-control,
+.form-select {
+  height: 48px;
+
+  border-radius: 12px;
+
+  border: 1px solid #d6e3f1;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #1565c0;
+
+  box-shadow: 0 0 0 .15rem rgba(21,101,192,.15);
+}
+
+.input-group-text {
+  background: white;
+}
+
+/* =========================
+   TABLA INVENTARIO
+========================= */
+
+.table th {
+  background: #eef5ff;
+
+  color: #0d47a1;
+
+  text-align: center;
+
+  font-weight: 700;
+}
+
+.table td {
+  text-align: center;
+  vertical-align: middle;
+}
+
+.table-hover tbody tr:hover {
+  background: #f8fbff;
+}
+
+.table .badge {
+  padding: 8px 15px;
+  border-radius: 20px;
+}
+
+/* =========================
+   ICONOS TABLA
+========================= */
+
+.table .text-primary {
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.table .text-primary:hover {
+  color: #1565c0 !important;
+}
+
+/* =========================
+   ALERTAS
+========================= */
+
+.alert-item {
+  padding: 15px;
+
+  border-radius: 15px;
+
+  margin-bottom: 15px;
+}
+
+.alert-item:last-child {
+  margin-bottom: 0;
+}
+
+.alert-item strong {
+  display: block;
+
+  margin-bottom: 5px;
+}
+
+.alert-item p {
+  margin: 0;
+}
+
+.alert-item.danger {
+  background: #ffe8e8;
+  border-left: 6px solid #dc3545;
+}
+
+.alert-item.warning {
+  background: #fff3db;
+  border-left: 6px solid #ff9800;
+}
+
+.alert-item.info {
+  background: #e7f5ff;
+  border-left: 6px solid #2196f3;
+}
+
+/* =========================
+   RESUMEN INVENTARIO
+========================= */
+
+.inventory-summary {
+  height: 320px;
+}
+
+.inventory-summary canvas {
+  max-height: 260px;
+}
+
+/* =========================
+   MOVIMIENTOS
+========================= */
+
+.badge.bg-success {
+  background: #d4f8df !important;
+  color: #087f23 !important;
+}
+
+.badge.bg-primary {
+  background: #dfefff !important;
+  color: #0d47a1 !important;
+}
+
+.badge.bg-warning {
+  background: #fff2cd !important;
+}
+
+/* =========================
+   BOTONES
+========================= */
+
+.btn-primary {
+  border: none;
+
+  background: #1565c0;
+
+  border-radius: 12px;
+
+  font-weight: 600;
+}
+
+.btn-primary:hover {
+  background: #0d47a1;
+
+  transform: translateY(-2px);
+
+  transition: .3s;
+}
+
+.btn-success {
+  border-radius: 12px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 1200px) {
+
+  .inventory-manager-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+@media (max-width: 992px) {
+
+  .inventory-manager-header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+}
+
+@media (max-width: 768px) {
+
+  .inventory-manager-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .inventory-manager-title {
+    font-size: 2rem;
+  }
+
+}

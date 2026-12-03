@@ -1,0 +1,270 @@
+/* =========================
+   ENCABEZADO
+========================= */
+
+.ventas-manager-header {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+
+  background: rgba(255,255,255,.97);
+
+  padding: 30px;
+
+  border-radius: 22px;
+
+  margin-bottom: 25px;
+
+  box-shadow: 0 6px 18px rgba(0,0,0,.08);
+}
+
+.ventas-manager-icon {
+  width: 100px;
+  height: 100px;
+
+  background: #0d47a1;
+  color: white;
+
+  border-radius: 50%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-size: 45px;
+}
+
+.ventas-manager-title {
+  margin: 0;
+
+  color: #0d47a1;
+
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.ventas-manager-subtitle {
+  margin-top: 6px;
+
+  color: #5f6b7a;
+
+  font-size: 1.15rem;
+}
+
+/* =========================
+   KPI CARDS
+========================= */
+
+.ventas-manager-stats {
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 20px;
+
+  margin-bottom: 25px;
+}
+
+.ventas-kpi {
+  display: flex;
+  align-items: center;
+
+  gap: 18px;
+
+  padding: 25px;
+
+  border-radius: 18px;
+
+  box-shadow: 0 8px 20px rgba(0,0,0,.08);
+
+  transition: .3s;
+}
+
+.ventas-kpi:hover {
+  transform: translateY(-4px);
+}
+
+.ventas-kpi svg {
+  font-size: 48px;
+}
+
+.ventas-kpi h2 {
+  margin: 0;
+
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.ventas-kpi p {
+  margin: 0;
+
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.ventas-kpi span {
+  color: #1b9e3e;
+  font-weight: 700;
+}
+
+/* =========================
+   COLORES TARJETAS
+========================= */
+
+.ventas-dia {
+  background: #e8f3ff;
+}
+
+.ventas-dia svg,
+.ventas-dia h2 {
+  color: #1565c0;
+}
+
+.ventas-mes {
+  background: #dff8f2;
+}
+
+.ventas-mes svg,
+.ventas-mes h2 {
+  color: #009688;
+}
+
+.clientes {
+  background: #ece9ff;
+}
+
+.clientes svg,
+.clientes h2 {
+  color: #3949ab;
+}
+
+.tickets {
+  background: #e4f9ff;
+}
+
+.tickets svg,
+.tickets h2 {
+  color: #00acc1;
+}
+
+/* =========================
+   TARJETAS GENERALES
+========================= */
+
+.card {
+  border: none !important;
+
+  border-radius: 18px !important;
+
+  overflow: hidden;
+
+  box-shadow: 0 8px 20px rgba(0,0,0,.08);
+}
+
+.card-header {
+  background: linear-gradient(
+    90deg,
+    #002c75,
+    #0d47a1
+  ) !important;
+
+  color: white !important;
+
+  border: none !important;
+
+  padding: 15px 20px;
+
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+/* =========================
+   PRODUCTOS TOP
+========================= */
+
+.top-product {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 18px 0;
+
+  border-bottom: 1px solid #edf2f8;
+}
+
+.top-product:last-child {
+  border-bottom: none;
+}
+
+.top-product span {
+  color: #0d47a1;
+  font-weight: 600;
+}
+
+.top-product strong {
+  color: #1565c0;
+}
+
+/* =========================
+   TABLA
+========================= */
+
+.table th {
+  text-align: center;
+
+  color: #0d47a1;
+
+  font-weight: 700;
+
+  background: #eef5ff;
+}
+
+.table td {
+  vertical-align: middle;
+  text-align: center;
+}
+
+.table-hover tbody tr:hover {
+  background: #f8fbff;
+}
+
+/* =========================
+   GRAFICAS
+========================= */
+
+canvas {
+  max-width: 100%;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 1200px) {
+
+  .ventas-manager-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+@media (max-width: 992px) {
+
+  .ventas-manager-header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+}
+
+@media (max-width: 768px) {
+
+  .ventas-manager-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .ventas-manager-title {
+    font-size: 2rem;
+  }
+
+}
